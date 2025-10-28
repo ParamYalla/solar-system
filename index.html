@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar System Explorer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="universe">
+      <div class="planet sun" data-name="Sun">
+        <span class="label">Sun</span>
+      </div>
+
+      <div class="planet mercury" data-name="Mercury">
+        <img src="plt/mercury.png" alt="Mercury" />
+        <span class="label">Mercury</span>
+      </div>
+      <div class="planet venus" data-name="Venus">
+        <img src="plt/venus.png" alt="Venus" />
+        <span class="label">Venus</span>
+      </div>
+      <div class="planet earth" data-name="Earth">
+        <img src="plt/earth.png" alt="Earth" />
+        <span class="label">Earth</span>
+      </div>
+      <div class="planet mars" data-name="Mars">
+        <img src="plt/mars.png" alt="Mars" />
+        <span class="label">Mars</span>
+      </div>
+      <div class="planet jupiter" data-name="Jupiter">
+        <img src="plt/jupiter.png" alt="Jupiter" />
+        <span class="label">Jupiter</span>
+      </div>
+      <div class="planet saturn" data-name="Saturn">
+        <img src="plt/saturn.png" alt="Saturn" />
+        <span class="label">Saturn</span>
+      </div>
+      <div class="planet uranus" data-name="Uranus">
+        <img src="plt/uranus.png" alt="Uranus" />
+        <span class="label">Uranus</span>
+      </div>
+      <div class="planet neptune" data-name="Neptune">
+        <img src="plt/neptune.png" alt="Neptune" />
+        <span class="label">Neptune</span>
+      </div>
+
+      <!-- Comets -->
+      <div class="comet"></div>
+      <div class="comet delay1"></div>
+      <div class="comet delay2"></div>
+
+      <!-- Stars -->
+      <div class="stars"></div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close">×</span>
+        <h2 id="planetName"></h2>
+        <img id="modalImg" src="" alt="" />
+        <p id="planetInfo"></p>
+        <div class="facts">
+          <p><strong>Diameter:</strong> <span id="diameter"></span></p>
+          <p><strong>Distance from Sun:</strong> <span id="distance"></span></p>
+          <p><strong>Moons:</strong> <span id="moons"></span></p>
+          <p><strong>Day Length:</strong> <span id="day"></span></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
